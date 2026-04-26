@@ -3,7 +3,7 @@ from discord.ext import commands
 from discord.ui import View, Button, Modal, TextInput
 import os
 
-TOKEN = "MTQ5NTk0MjY2MDQyMTMyMDg0NA.GXifpw.3WJC6Y-oB5WESxWuolkm3QNSJHOKqkbpAb0p_s"
+TOKEN = os.getenv("TOKEN_PRF")
 
 CANAL_AUSENCIA_ID = 1495089958753538218
 LOG_AUSENCIA_ID = 1497790406971359382
